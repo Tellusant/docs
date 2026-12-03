@@ -10,6 +10,10 @@ image: /assets/soca/social-card-prez.png
 Public speeches, lectures and other presentations in slide format by Tellusant members.     
 
 ---
+
+### [Staffan Canback: *How to Make Sense of Market Share Changes: Introduction to Arithmetic-Geometric Mean*](S.Canback-Tellusant-AGM-intro.pdf)
+There is something strange with conventional market share calculations. Companies typically calculate changes in market share with share(now)-share(then), but this approach does not align with the real world. AGM solves this.
+
 ### [Staffan Canback: How Tellusant Uses AI Beyond Large Language Models: SSA AI vs. LLM AI](ssa-vs-llm.md)
 This is from an internal training session at Tellusant. The topic was that LLMs are not the only AI models. Most people think of LLMs (ChatGPT, Claude etc.) as defining AI, but this is an incorrect view.  
 $\qquad$ *The deck was in part created based on a dialogue with Gemini, [reported verbatim here](ssa-llm-verbatim.md).*
