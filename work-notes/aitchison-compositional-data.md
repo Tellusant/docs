@@ -246,7 +246,5 @@ if __name__ == "__main__":
 
 ---
 
-## Practical Caveats for Market Share Data
-
-* **Handling exact zeros:** Because $\ln(0)$ is undefined, if a competitor has 0% share in a given period or region, you must either treat it as a rounded/count zero (using multiplicative replacement or Bayesian-multiplicative imputation) or group tiny niche players into an "Other" category.
-* **Writing it up:** In a methods section, you can describe your dataset as *"compositional market share data constrained to the $D$-part Aitchison simplex, analyzed using log-ratio transformations to avoid spurious correlation."*
+## Description for Footnoted
+*"compositional market share data constrained to the $D$-part Aitchison simplex, analyzed using log-ratio transformations to avoid spurious correlation."*
