@@ -2,7 +2,7 @@
 title: "ENSO: El Niño, La Niña, The Southern Oscillation"
 description: "El Niño and La Niña are notoriously unpredictable, almost chaotic. Here we see the history graphically. I also discuss commodity price trading based on the data."
 date: 2026-12-03
-image: /assets/social-card-enso.png
+image: /assets/soca/social-card-enso.png
 ---
 
 # ENSO: El Niño, La Niña, The Southern Oscillation
