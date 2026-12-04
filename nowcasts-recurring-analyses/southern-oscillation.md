@@ -15,9 +15,9 @@ El Niño and La Niña are notoriously unpredictable, almost chaotic. Here we see
 
 ## Southern Oscillation Characteristics
 
-The Southern Oscillation is the shifting currents in the Pacific Ocean near South America. Depending on how it shifts we get a warm weather phenomenon called El Niño or a cold weather phenomenon called La Niña. It affects not only South America, but also North America and Africa, and sometimes beyond.
+The Southern Oscillation is the shifting currents in the Pacific Ocean near South America. Depending on how it shifts we get a warm weather phenomenon called El Niño or a cold weather phenomenon called La Niña. It affects not only South America, but also North America and Africa, and sometimes beyond. On average, there is an El Niño every 4 years and a La Niña every 5 years.
 
-Agricultural yields and commodity prices are heavily influenced by the Southern Oscillation for many crops. In 2024, cocoa prices spiked because of a strong El Niño negatively impacting production in west Africa.
+Agricultural yields and commodity prices for many crops are heavily influenced by the Southern Oscillation. In 2024, cocoa prices spiked because of a strong El Niño negatively impacting production in west Africa.
 
 We track the Southern Oscillation systematically because some of our clients have an intense interest in how it evolves. The graph below shows the trend since 2000.
 
