@@ -36,7 +36,7 @@ Once there are measurable signs of an El Niño (not only modelled signs) it is p
 > Formally, with NINO being El Niño part of the Southern Oscillation, *E* being evidence of the event, and *δ*
 the historical price shock for the event:
 >
-> $$\Delta P_{t+h} = \mathbb{P}(\text{NINO} \mid E_t) \cdot \delta_{\text{strong}} + \mathbb{P}(\text{NINO} \mid E_t)^c \cdot \delta_{\text{weak}}$$
+> $$\Delta P_{t+h} = \mathbb{P}(\text{NINO} \mid E_t) \cdot \delta_{\text{strong}} + \mathbb{P}(\text{NINO} \mid E_t)^c \cdot \delta_{\text{weak}}$$  
 {: .blockcomment}
 
 This is surely known to commodities futures traders like John W. Henry & Company, just as we know it.
