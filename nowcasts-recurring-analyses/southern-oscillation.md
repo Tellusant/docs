@@ -33,26 +33,23 @@ We track the Southern Oscillation systematically because some of our clients hav
 
 Once there are measurable signs of an El Niño (not only modelled signs) it is possible to predict commodity prices.
 
-> Formally, with NINO being El Niño part of the Southern Oscillation, *E* being evidence of the event, and *δ*
+Formally, with NINO being El Niño part of the Southern Oscillation, *E* being evidence of the event, and *δ*
 the historical price shock for the event:
->
-> $$\Delta P_{t+h} = \mathbb{P}(\text{NINO} \mid E_t) \cdot \delta_{\text{strong}} + \mathbb{P}(\text{NINO} \mid E_t)^c \cdot \delta_{\text{weak}}$$  
-{: .blockcomment}
 
-This is surely known to commodities futures traders like John W. Henry & Company, just as we know it.
+$$\Delta P_{t+h} = \mathbb{P}(\text{NINO} \mid E_t) \cdot \delta_{\text{strong}} + \mathbb{P}(\text{NINO} \mid E_t)^c \cdot \delta_{\text{weak}}$$  
+
+This is surely known to commodities futures traders, just as we know it.
 
 ## Trading on Commodities Prices
 
-Having the price insight tradeable for a gain in a futures contract is a different thing. Traders have a second ***secret*** insight that they combine with the ENSO insight.
+Having the price insight tradeable for a gain in a futures contract is a different thing. Traders have a second ***secret*** insight that they combine with the ENSO insight.  
 
-> Formally, with *S* being the secret, this takes the form: 
->
-> $$\Delta P_{t+h} = \mathbb{P}(\text{NINO} \cap S \mid E_t) \cdot \delta_{\text{strong}} + \mathbb{P}(\text{NINO} \cap S \mid E_t)^c \cdot \delta_{\text{weak}}$$  
-{: .blockcomment}
+Formally, with *S* being the secret, this takes the form: 
 
-> or, if *S* is contingent on the NINO event:
-> 
-> $$\Delta P_{t+h} = \underbrace{\left[ \mathbb{P}(S \mid \text{NINO}) \cdot \mathbb{P}(\text{NINO} \mid E_t) \right]}_{\text{Joint contingency}} \cdot \delta_{\text{strong}} + \left[ \mathbb{P}(S \cap \text{NINO} \mid E_t) \right]^c \cdot \delta_{\text{weak}}$$  
-{: .blockcomment}
+$$\Delta P_{t+h} = \mathbb{P}(\text{NINO} \cap S \mid E_t) \cdot \delta_{\text{strong}} + \mathbb{P}(\text{NINO} \cap S \mid E_t)^c \cdot \delta_{\text{weak}}$$  
+
+or, if *S* is contingent on the NINO event:
+
+$$\Delta P_{t+h} = \underbrace{\left[ \mathbb{P}(S \mid \text{NINO}) \cdot \mathbb{P}(\text{NINO} \mid E_t) \right]}_{\quad\text{Joint contingency}} \cdot \delta_{\text{strong}} + \left[ \mathbb{P}(S \cap \text{NINO} \mid E_t) \right]^c \cdot \delta_{\text{weak}}$$  
 
 This is what futures traders act on. Such firms would be fools to divulge their secrets (*S*). Neither do we.
