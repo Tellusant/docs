@@ -1,4 +1,4 @@
-# 6-Industry Taxonomy & Forecasting Error Loss Framework (87 Mapped Companies)
+# Error - Company Taxonomy (87 Mapped Companies)
 
 ## Executive Summary
 
