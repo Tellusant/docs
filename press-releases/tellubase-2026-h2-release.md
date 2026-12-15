@@ -1,6 +1,7 @@
 ---
 title: "TelluBase 2nd Half 2026 Semi-Annual Edition Released by Tellusant"
 description: "Tellusant today released the November 2026 update of TelluBase. This is the ninth major update."
+date: 2026-12-15
 image: https://tellusant.github.io/docs/assets/social-card-pub.png
 ---
 # TelluBase 2nd Half 2026 Semi-Annual Edition Released by Tellusant 
