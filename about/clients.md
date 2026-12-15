@@ -1,8 +1,8 @@
 ---
 title: "Clients"
-description: "These are client companies and institutions served by Tellusant and its leaders over the years.
-"
+description: "These are client companies and institutions served by Tellusant and its leaders over the years."
 image: /assets/social-card-about.png
+redirect_from: /legitimacy/clients-pre-tellusant.html
 ---
 # Significant Clients
 <a href="{{ site.company.url }}" target="_blank" style="color: black; text-decoration: none;"><i>By {{ site.company.name }}</i></a>
