@@ -11,7 +11,7 @@ News Provided By Tellusant, Inc. May 14, 2026, 12:30 GMT
 ---
 *TelluBase contains consumer classes, socioeconomic, economic, and demographic data for 218 countries, 2600 cities and 2500 subdivisions, 2000–2050.*  
 
-BOSTON, MA, UNITED STATES, December 9, 2025 /EINPresswire.com/ --  
+BOSTON, MA, UNITED STATES, May 14, 2026 /[EINPresswire.com](https://www.einpresswire.com/)/ --  
 
 Tellusant today released the May 2026 update of TelluBase. This is the eighth major update. The forecast for 2026 shows 0.3% lower global growth compared to previous (November 2025) edition.  
 
