@@ -6,13 +6,14 @@ image: https://tellusant.github.io/docs/assets/social-card-pub.png
 # TelluBase H1 2026 Semi-Annual Edition Now Released by Tellusant  
 News Provided By Tellusant, Inc. May 14, 2026, 12:30 GMT  
 
-[Originally published om EIN Presswire](https://www.einpresswire.com/article/870724128/tellusant-inc-releases-h2-2025-semi-annual-update-of-its-tellubase-product)  
+[Originally published on EIN Presswire](https://www.einpresswire.com/article/870724128/tellusant-inc-releases-h2-2025-semi-annual-update-of-its-tellubase-product)  
 
 ---
 *TelluBase contains consumer classes, socioeconomic, economic, and demographic data for 218 countries, 2600 cities and 2500 subdivisions, 2000–2050.*  
 
 BOSTON, MA, UNITED STATES, December 9, 2025 /EINPresswire.com/ --  
-Tellusant today released the May 2026 update of [TelluBase](https://tellubase.com). This is the eighth major update. The forecast for 2026 shows 0.3% lower global growth compared to previous (November 2025) edition.  
+
+Tellusant today released the May 2026 update of TelluBase. This is the eighth major update. The forecast for 2026 shows 0.3% lower global growth compared to previous (November 2025) edition.  
 
 **UPDATE SPECIFICS**  
 The release incorporates new global data such as the International Monetary Fund's April 2026 country forecasts, the US government's Economic Research Service's long-term economic growth forecasts, new data from national statistics offices, and more.  
@@ -29,7 +30,7 @@ Stratboard provides substantial productivity benefits to organizations utilizing
 Even more powerful is Stratboard within PoluSim, our strategic forecasting application. Here the integration between external macro data and internal category / brand data is seamlessly queried, thereby creating automated insights presentations.
 
 **ABOUT TELLUBASE**  
-TelluBase is the only database in world that breaks down consumer groups by classes and age level across countries, cities, subnational divisions, and years.  
+[TelluBase](https://tellubase.com) is the only database in world that breaks down consumer groups by classes and age level across countries, cities, subnational divisions, and years.  
 
 Most users find the 1-, 3-, 5-, or 10-year forecast horizons suitable. However, 20 years is required, for example for fixed asset investment decisions. TelluBase contains data till 2050. The ultra-long-term forecasts are based on countries' productive capacity for growth.  
 
