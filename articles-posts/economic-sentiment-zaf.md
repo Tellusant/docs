@@ -2,6 +2,7 @@
 title: "South Africa Economic Sentiment Analysis Using AI"
 description:  "This article shows how we perform semantic analysis of qualitative reports using automated parsing, scoring and weighting, leveraging a custom-trained AI model."
 image: /assets/social-card-pub.png
+redirect: /economic-and-policy-sentiment-zaf.html
 ---
 
 # South Africa Economic Sentiment Analysis Using AI
