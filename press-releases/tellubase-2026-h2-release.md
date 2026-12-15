@@ -6,13 +6,13 @@ image: https://tellusant.github.io/docs/assets/social-card-pub.png
 # TelluBase 2nd Half 2026 Semi-Annual Edition Released by Tellusant 
 News Provided By Tellusant, Inc. December 15, 2026, 12:30 GMT  
 
-[Originally published om EIN Presswire][(https://www.einpresswire.com/article/870724128/tellusant-inc-releases-h2-2025-semi-annual-update-of-its-tellubase-product](https://www.einpresswire.com/article/962509890/tellubase-2nd-half-2026-semi-annual-edition-released-by-tellusant)  
+[Originally published om EIN Presswire](https://www.einpresswire.com/article/962509890/tellubase-2nd-half-2026-semi-annual-edition-released-by-tellusant)  
 
 ---
 *TelluBase contains consumer classes, socioeconomic, economic, and demographic data for 218 countries, 2600 cities and 2500 subdivisions, 2000–2050.*  
 
 BOSTON, MA, UNITED STATES, December 15, 2026 /EINPresswire.com/ --  
-[Tellusant today released the November 2026 update of TelluBase](https://tellubase.com). This is the ninth major update. The forecast for 2027 shows global GDP growth of 2.9% (of which 1.0% comes from demographic changes). This is slightly above average since 1970, and a marginal improvement on 2026. Thus, it will likely be a typical year. 
+Tellusant today released the November 2026 update of TelluBase. This is the ninth major update. The forecast for 2027 shows global GDP growth of 2.9% (of which 1.0% comes from demographic changes). This is slightly above average since 1970, and a marginal improvement on 2026. Thus, it will likely be a typical year. 
 
 **UPDATE SPECIFICS**  
 First, the TelluBase website has been thoroughly updated for ease of use and new functionality. It now contains worked examples for how to use TelluBase beyond Here is one example: Here is a deeply analytical example of how TelluBase is used: [Subnational ICT Opportunities in South Africa](../articles-posts/south-africa-subnational-ict-opportunities.md).
@@ -25,7 +25,7 @@ Third, Tellusant has thoroughly revised its approach its approach to the relatio
 
 
 **ABOUT TELLUBASE**  
-TelluBase is the only subnational economic database in the world. Among other things, it breaks down consumer groups by socioeconomic classes or income brackets, as well as by age cohorts.
+[TelluBase is the only subnational economic database in the world](https://tellubase.com). Among other things, it breaks down consumer groups by socioeconomic classes or income brackets, as well as by age cohorts.
 
 Most users find the 1-, 3-, 5-, or 10-year forecast horizons suitable. However, 20 years is required, for example for fixed asset investment decisions. TelluBase contains data till 2050. The ultra-long-term forecasts are based on countries' productive capacity for growth.
 
