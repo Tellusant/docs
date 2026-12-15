@@ -11,7 +11,7 @@ News Provided By Tellusant, Inc. December 15, 2026, 12:30 GMT
 ---
 *TelluBase contains consumer classes, socioeconomic, economic, and demographic data for 218 countries, 2600 cities and 2500 subdivisions, 2000–2050.*  
 
-BOSTON, MA, UNITED STATES, December 15, 2026 /EINPresswire.com/ --  
+BOSTON, MA, UNITED STATES, December 15, 2026 /[EINPresswire.com](https://www.einpresswire.com/)/ --  
 
 **Tellusant** today released the November 2026 update of TelluBase. This is the ninth major update. The forecast for 2027 shows global GDP growth of 2.9% (of which 1.0% comes from demographic changes). This is slightly above average since 1970, and a marginal improvement on 2026. Thus, it will likely be a typical year. 
 
