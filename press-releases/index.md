@@ -7,7 +7,7 @@ image: /assets/social-card-press.png
 
 <a href="{{ site.company_url }}" style="color: black; text-decoration: none;"><i>By Tellusant, Inc.</i>
 
-Read our press releases about the latest significant events at Tellusant
+Read our press releases about significant events at Tellusant.
 
 ---
 ### [2026-12-15 TelluBase 2nd Half 2026 Semi-Annual Edition Released by Tellusant](tellubase-2026-h2-release.md)  
