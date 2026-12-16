@@ -10,11 +10,9 @@ image: /assets/social-card-press.png
 Read our press releases about the latest significant events at Tellusant
 
 ---
-### [2026-12-15 TelluBase 2nd Half 2026 Semi-Annual Edition Released by Tellusant](tellubase-2026-h2-release.md)  
-   
-### [2026-06-11 Staffan Canbäck intervjuad av Affärsvärlden på nationaldagen om Sveriges svaga ekonomi](https://www.einpresswire.com/article/918722184/staffan-canb-ck-intervjuad-av-aff-rsv-rlden-p-nationaldagen-om-sveriges-svaga-ekonomi)  
-   
-### [2026-05-14 TelluBase 1st Half 2026 Semi-Annual Edition Released by Tellusant](tellubase-2026-h1-release.md)  
+### [2026-12-15 TelluBase 2nd Half 2026 Semi-Annual Edition Released by Tellusant](tellubase-2026-h2-release.md) <br><br>
+### [2026-06-11 Staffan Canbäck intervjuad av Affärsvärlden på nationaldagen om Sveriges svaga ekonomi](https://www.einpresswire.com/article/918722184/staffan-canb-ck-intervjuad-av-aff-rsv-rlden-p-nationaldagen-om-sveriges-svaga-ekonomi) <br><br>
+### [2026-05-14 TelluBase 1st Half 2026 Semi-Annual Edition Released by Tellusant](tellubase-2026-h1-release.md) <br><br>
 
 ### [2025-12-09 Tellusant Releases H2 2025 Semi-Annual Update of Its TelluBase Product](tellubase-2025-h2-release.md)  
 
