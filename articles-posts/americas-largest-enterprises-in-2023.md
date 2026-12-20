@@ -1,18 +1,18 @@
 ---
-title: "America's Largest Enterprises Ranking in 2023"
+title: "America's Largest Enterprises Ranking in 2023 (ALERT)"
 description: "Tellusant's first list of America's Largest Enterprises Ranking in the 2020s (ALERT) is out. It ranks the largest U.S. companies by value-added (VA)."
 date: 2024-04-20
 image: /assets/social-card-alert.png
 ---
 
 
-# America's Largest Enterprises Ranking in 2023
+# America's Largest Enterprises Ranking in 2023 (ALERT)
 
 <a href="{{ site.related_sites.canback.url }}" target="_blank" style="color: black; text-decoration: none;"><i>By Dr. Staffan Canback</i></a>, <a href="{{ site.company.url }}" target="_blank" style="color: black; text-decoration: none;"><i>Tellusant, Inc.</i>
 
 Tellusant's first list of America's Largest Enterprises Ranking in the 2020s (ALERT) is out. It ranks the largest U.S. companies by value-added (VA).
 
-Headline: **Alphabet overtook Apple in 2023 for top position.**
+Headline: Alphabet overtook Apple in 2023 for top position.
 
 Before discussing our list, a few words on why we use value-added as the size metric and bit on our methods.
 
@@ -29,7 +29,7 @@ The first three—VA, assets, employees—tell a size story. Revenue does not, w
 
 Why is revenue such a poor measure of size?
 
-Let us say that you sell us a pen for $1,000,000,000,001. We immediately sell it back to you for $1 trillion.
+Let us say that you sell us a pen for <span>$</span>1,000,000,000,001. We immediately sell it back to you for $1 trillion.
 
 You have suddenly created the world’s largest company by revenue, and we the second largest. Yet you have added just $1 in value.
 
