@@ -1,70 +1,68 @@
-# The Roaring Forty — America's Largest Companies in 2023
+---
+title: "America's Largest Enterprises Ranking in 2023 (ALERT)"
+description: "Tellusant's first list of America's Largest Enterprises Ranking in the 2020s (ALERT) is out. It ranks the largest U.S. companies by value-added (VA)."
+date: 2024-04-20
+image: /assets/soca/social-card-alert.png
+---
 
-**[Dr. Staffan Canback](https://www.linkedin.com/in/scanback/)**  
-Executive Chairman at Tellusant. Bridging management and science.
 
-*April 20, 2024*
+# America's Largest Enterprises Ranking in 2023 (ALERT)
 
-Tellusant's first official Roaring Forty list is out. It ranks the largest U.S. companies by value added—economist's preferred way to measure size.
+<a href="{{ site.related_sites.canback.url }}" target="_blank" style="color: black; text-decoration: none;"><i>By Dr. Staffan Canback</i></a>, <a href="{{ site.company.url }}" target="_blank" style="color: black; text-decoration: none;"><i>Tellusant, Inc.</i>
 
-**Alphabet overtook Apple by $400 million in value added in 2023.** Alphabet generated $174.1 billion and Apple $173.7 billion.
+Tellusant's first list of America's Largest Enterprises Ranking in the 2020s (ALERT) is out. It ranks the largest U.S. companies by value-added (VA).
 
-Before discussing our list, a few words on why we use value added as the size metric and our methods.
+Headline: Alphabet overtook Apple in 2023 for top position.
 
-Definitions
-There are at least five ways to define corporate size:
+Before discussing our list, a few words on why we use value-added as the size metric and bit on our methods.
 
-Value Added (VA)
+## Definitions
+There are at least five ways to define corporate size:  
 
-Assets (net operating assets)
-
-(number of) Employees
-
-Revenue
-
-Cash Flow (free cash flow)
+- Value-Added (VA)  
+- Assets (net operating assets)  
+- (number of) Employees  
+- Revenue  
+- (Free) Cash flow  
 
 The first three—VA, assets, employees—tell a size story. Revenue does not, while cash flow is too variable to be useful.
 
 Why is revenue such a poor measure of size?
 
-Let us say that you sell us a pen for $1,000,000,000,001. We immediately sell it back to you for $1 trillion.
+Let us say that you sell us a pen for <span>$</span>1,000,000,000,001. We immediately sell it back to you for $1 trillion.
 
 You have suddenly created the world’s largest company by revenue, and we the second largest. Yet you have added just $1 in value.
 
-In real life, trading companies are close to the example. They generate enormous revenue but add little value. Distributors are next, followed by retailers. Banks and biotech, on the other hand, have high VA relative to revenue.
-
-We call value added as a share of revenue *density*. Among the companies we evaluated, Cardinal Health had a density of 3%. Morgan Stanley had the highest at 87%.
-
 Thus, **revenue is a meaningless metric** for comparing companies.
 
-Methods
+In real life, trading companies are close to the example. They generate enormous revenue but add little value. Distributors are next, followed by retailers. Banks and biotech, on the other hand, have high VA relative to revenue.
+
+We call value-added as a share of revenue *density*. Among the companies we evaluated, Cardinal Health had a density of 3%. Morgan Stanley had the highest at 87%.
+
+## Methods
 What is VA for a company? It is what is created internally. This is the sum of labor and capital that belong to the company. It excludes external purchases, which are VA of other companies. VA = revenue minus purchases = labor plus capital expenses (including tax payments). We call this General VA.
 
-**The sum of VA from companies and other entities in a country equals gross domestic product.**¹
+**The sum of VA from companies and other entities in a country equals gross domestic product.¹**
 
 VA is the preferred size metric of governments and economists (who hardly look at revenue).
 
-In our case, we use Specific VA. This differs from General VA by excluding non-asset specific activities. With this, VA equals operating profits plus  operating expenses (with some adjustments). This in turn is gross profit in most cases.²
+In our case, we use *Specific VA*. This differs from *General VA* by excluding non-asset specific activities. With this, VA equals operating profits plus operating expenses (with some adjustments). This in turn is gross profit in most cases.²
 
-Specific VA = Operating profits + Operating expenses = Gross margin
+*Specific VA = Operating profits + Operating expenses = Gross margin*
 
-120 companies were evaluated for calendar year 2023. If their fiscal year differ from calendar year³, we use the sum of the four calendar year quarters. If companies have off-quarter reporting⁴, we use the quarters closest to the calendar year (max one month off).
+120 companies were evaluated for calendar year 2023. If a fiscal year differs from a calendar year³, we use the sum of the four calendar-year quarters. If companies have off-quarter reporting⁴, we use the quarters closest to the calendar year (this makes it max one month off).
 
-The Roaring Forty
-The Roaring Forty list for 2023 is shown in the graph below.
+## ALERT
+The ALERT list for 2023 is shown in the graph below.
 
+<p align="center">
+<img  src="assets/images/alert/tellusant-americas-largest-enterprises-ranking-2023.png" width="600" alt="Tellusant: America's largest enterprises ranking in 20235">
+</p>
 
-
-Minimize image
-Edit image
-Delete image
-
-Add a caption (optional)
 
 A few themes stand out:
 
-The Tech Juggernaut
+### The Tech Juggernaut
 The U.S. has by far the most vibrant tech sector in the world. Many countries have entrepreneurs and startups, but only the U.S. has managed to scale a few such companies to make half of the Top 10. Facebook, now Meta, was founded less than 20 years before the 2023 list. Google, now Alphabet, a few years earlier.
 
 This success is not self-made by the younger companies. They stand on the shoulders of earlier giants like Hewlett-Packard, IBM, and Microsoft (still in the race), Intel, or Texas Instruments.
@@ -95,10 +93,11 @@ Berkshire Hathaway climbed from 17th to 13th. Like General Electric many years a
 
 [Pfizer](https://www.linkedin.com/company/pfizer/) fell from 15th to 32nd due to its dependence on Covid-related revenue. As the CEO put it, “First, the hard truth. We missed our initial projections, largely due to the decline in sales of our COVID-19 products.”
 
-Finally, how much did the Roaring Forty grow between 2022 and 2023? 4.2%. That is, they barely beat inflation of 3.6%. This shows how hard it is to be at the top.
+Finally, how much did the ALERT list grow between 2022 and 2023? 4.2%. That is, they barely beat inflation of 3.6%. This shows how hard it is to be at the top.
 
-This concludes this year’s review of America’s largest companies. Tellusant will publish the Roaring Forty annually.
+This concludes this year’s review of America’s largest companies. Tellusant will publish the ALERT list annually.
 
+---
 ## Notes
 
 ¹ After deducting subsidies and adding taxes.
