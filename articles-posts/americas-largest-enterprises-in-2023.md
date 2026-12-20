@@ -5,21 +5,24 @@ Executive Chairman at Tellusant. Bridging management and science.
 
 *April 20, 2024*
 
-Tellusant's first official Roaring Forty list is out. It ranks the largest public U.S. companies by value added—economists’ preferred way to measure size.
+Tellusant's first official Roaring Forty list is out. It ranks the largest U.S. companies by value added—economist's preferred way to measure size.
 
 **Alphabet overtook Apple by $400 million in value added in 2023.** Alphabet generated $174.1 billion and Apple $173.7 billion.
 
 Before discussing our list, a few words on why we use value added as the size metric and our methods.
 
-## Definitions
+Definitions
+There are at least five ways to define corporate size:
 
-There are at least five ways to define corporate size.
+Value Added (VA)
 
-1. Value added (VA)
-2. Assets (net operating assets)
-3. Number of employees
-4. Revenue
-5. Cash flow (free cash flow)
+Assets (net operating assets)
+
+(number of) Employees
+
+Revenue
+
+Cash Flow (free cash flow)
 
 The first three—VA, assets, employees—tell a size story. Revenue does not, while cash flow is too variable to be useful.
 
@@ -33,77 +36,35 @@ In real life, trading companies are close to the example. They generate enormous
 
 We call value added as a share of revenue *density*. Among the companies we evaluated, Cardinal Health had a density of 3%. Morgan Stanley had the highest at 87%.
 
-Thus, revenue is a meaningless metric for comparing companies.
+Thus, **revenue is a meaningless metric** for comparing companies.
 
-## Methods
-
+Methods
 What is VA for a company? It is what is created internally. This is the sum of labor and capital that belong to the company. It excludes external purchases, which are VA of other companies. VA = revenue minus purchases = labor plus capital expenses (including tax payments). We call this General VA.
 
-The sum of VA from companies and other entities in a country equals gross domestic product.¹
+**The sum of VA from companies and other entities in a country equals gross domestic product.**¹
 
-VA is the preferred size metric of governments and economists who hardly look at revenue.
+VA is the preferred size metric of governments and economists (who hardly look at revenue).
 
-In our case, we use Specific VA. This differs from General VA by excluding non-asset specific activities. With this, VA equals operating profits plus operating expenses (with some adjustments). This in turn is gross profit in most cases.²
+In our case, we use Specific VA. This differs from General VA by excluding non-asset specific activities. With this, VA equals operating profits plus  operating expenses (with some adjustments). This in turn is gross profit in most cases.²
 
-**Specific VA = Operating profit + Operating expenses ≈ Gross profit**
+Specific VA = Operating profits + Operating expenses = Gross margin
 
-We evaluated 120 companies for calendar year 2023. When a company’s fiscal year differed from the calendar year,³ we summed the four quarters covering the calendar year. For companies with off-quarter reporting,⁴ we used the four quarters closest to the calendar year, allowing a difference of up to one month.
+120 companies were evaluated for calendar year 2023. If their fiscal year differ from calendar year³, we use the sum of the four calendar year quarters. If companies have off-quarter reporting⁴, we use the quarters closest to the calendar year (max one month off).
 
-## The Roaring Forty
+The Roaring Forty
+The Roaring Forty list for 2023 is shown in the graph below.
 
-![The Roaring Forty in 2023, ranked by value added in billions of U.S. dollars](ALERT-2023.png)
 
-### The 2023 rankings
 
-A positive change means the company moved up. We calculated the 2022 ranks from the changes shown in the chart and retained the chart’s order where rounded values coincide.
+Minimize image
+Edit image
+Delete image
 
-| 2023 rank | Company | Value added ($ billion) | 2022 rank | Change |
-|---:|:---|---:|---:|---:|
-| 1 | Alphabet | 174.1 | 2 | +1 |
-| 2 | Apple | 173.7 | 1 | -1 |
-| 3 | Microsoft | 158.7 | 4 | +1 |
-| 4 | Walmart | 158.0 | 3 | -1 |
-| 5 | JPMorgan Chase | 112.7 | 6 | +1 |
-| 6 | Meta | 108.9 | 7 | +1 |
-| 7 | Amazon | 93.8 | 14 | +7 |
-| 8 | UnitedHealth Group | 91.0 | 9 | +1 |
-| 9 | Comcast | 84.8 | 8 | -1 |
-| 10 | Exxon Mobil | 84.1 | 5 | -5 |
-| 11 | Verizon | 79.1 | 10 | -1 |
-| 12 | Bank of America | 78.2 | 11 | -1 |
-| 13 | Berkshire Hathaway | 74.0 | 17 | +4 |
-| 14 | AT&T | 72.3 | 13 | -1 |
-| 15 | Chevron | 60.4 | 12 | -3 |
-| 16 | Johnson & Johnson | 58.6 | 16 | 0 |
-| 17 | CVS Health | 54.4 | 18 | +1 |
-| 18 | Home Depot | 51.0 | 19 | +1 |
-| 19 | PepsiCo | 49.6 | 22 | +3 |
-| 20 | Wells Fargo | 47.6 | 20 | 0 |
-| 21 | NVIDIA | 44.3 | 79 | +58 |
-| 22 | Morgan Stanley | 44.0 | 27 | +5 |
-| 23 | Merck | 44.0 | 23 | 0 |
-| 24 | Citigroup | 43.6 | 21 | -3 |
-| 25 | Procter & Gamble | 42.3 | 26 | +1 |
-| 26 | HCA Healthcare | 42.2 | 25 | -1 |
-| 27 | Oracle | 37.1 | 30 | +3 |
-| 28 | Cisco | 36.8 | 28 | 0 |
-| 29 | Bristol Myers Squibb | 34.3 | 29 | 0 |
-| 30 | IBM | 34.3 | 31 | +1 |
-| 31 | AbbVie | 33.9 | 24 | -7 |
-| 32 | Pfizer | 33.5 | 15 | -17 |
-| 33 | Lowe’s | 32.3 | 32 | -1 |
-| 34 | Goldman Sachs | 32.0 | 33 | -1 |
-| 35 | Kroger | 31.8 | 34 | -1 |
-| 36 | Disney | 30.5 | 36 | 0 |
-| 37 | Costco | 30.4 | 38 | +1 |
-| 38 | Elevance Health | 27.8 | 41 | +3 |
-| 39 | Coca-Cola | 27.2 | 42 | +3 |
-| 40 | Eli Lilly | 27.0 | 57 | +17 |
+Add a caption (optional)
 
-*Sources include corporate 10-K filings, Yahoo Finance and Tellusant analysis.*
+A few themes stand out:
 
-### The Tech Juggernaut
-
+The Tech Juggernaut
 The U.S. has by far the most vibrant tech sector in the world. Many countries have entrepreneurs and startups, but only the U.S. has managed to scale a few such companies to make half of the Top 10. Facebook, now Meta, was founded less than 20 years before the 2023 list. Google, now Alphabet, a few years earlier.
 
 This success is not self-made by the younger companies. They stand on the shoulders of earlier giants like Hewlett-Packard, IBM, and Microsoft (still in the race), Intel, or Texas Instruments.
