@@ -10,24 +10,24 @@ image: /assets/social-card-pub.png
 
 <a href="{{ site.related_sites.canback.url }}" target="_blank" style="color: black; text-decoration: none;"><i>By {{ site.related_sites.canback.name }}</i></a>, <a href="{{ site.company.url }}" target="_blank" style="color: black; text-decoration: none;"><i>{{ site.company.name }}</i></a> <span> | </span>*2024--04-20*
 
-Tellusant's first official Roaring Forty list is out. It ranks the largest U.S. companies by value added—economist's preferred way to measure size.
+Tellusant's first official ALERT (America's Largest Enterprises Ranking in the Twenties) list is out. It ranks the U.S. companies by value-added—economist's preferred way to measure size.
 
 Alphabet rose to the top in 2023, overtaking Apple.
 
 Before discussing our list, a few words on why we use value added as the size metric and our methods.
 
-Definitions
-There are at least five ways to define corporate size:
+## Definitions
+There are at least five ways to define corporate size:  
 
-Value Added (VA)
+- Value Added (VA)  
 
-Assets (net operating assets)
+- Assets (net operating assets)  
 
-(number of) Employees
+- (number of) Employees  
 
-Revenue
+- Revenue  
 
-Cash Flow (free cash flow)
+- Cash Flow (free cash flow)  
 
 The first three—VA, assets, employees—tell a size story. Revenue does not, while cash flow is too variable to be useful.
 
@@ -41,31 +41,22 @@ In real life, trading companies are close to the example: enormous revenue, litt
 
 In our analysis that resulted in the list of 40 the largest companies, Cardinal Health has 3% VA as share of revenue. Morgan Stanley has the highest ratio at 87%. We call this density (see below).
 
-Thus, revenue is a meaningless metric for comparing companies.
+Thus, **revenue is a meaningless metric** for comparing companies.
 
-Methods
-What is VA for a company? It is what is created internally. This is the sum of labor and capital that belong to the company. It excludes external purchases, which are VA of other companies. VA = revenue minus purchases = labor plus capital expenses (including tax payments). We call this General VA.
+## Methods
+What is VA for a company? It is what is created internally. This is the sum of labor and capital that belong to the company. It excludes external purchases, which are VA of other companies. VA = revenue minus purchases = labor plus capital expenses (including tax payments). We call this *General VA*.
 
-The sum of VA from companies and other entities in a country equals gross domestic product.¹
+**The sum of VA from companies and other entities in a country equals gross domestic product.**¹
 
-VA is the preferred size metric of governments and economists who hardly look at revenue.
+VA is the preferred size metric of governments and economists (who hardly look at revenue).
 
-In our case, we use Specific VA. This differs from General VA by excluding non-asset specific activities. With this, VA equals operating profits plus  operating expenses (with some adjustments). This in turn is gross profit in most cases.²
+In our case, we use *Specific VA*. This differs from *General VA* by excluding non-asset specific activities. With this, VA equals operating profits plus  operating expenses (with some adjustments). This in turn is gross profit in most cases.²
 
-Specific VA = Operating profits + Operating expenses = Gross margin
+*Specific VA = Operating profits + Operating expenses = Gross margin*  
 
-120 companies were evaluated for calendar year 2023. If their fiscal year differ from calendar year³, we use the sum of the four calendar year quarters. If companies have off-quarter reporting⁴, we use the quarters closest to the calendar year (max one month off).
+120 companies were evaluated for calendar year 2023. If their fiscal year differ from calendar year³, we use the sum of the four calendar year quarters. If companies have off-quarter reporting⁴, we use the quarters closest to the calendar year (i.e., max one month off).
 
-The Roaring Forty
-The Roaring Forty list for 2023 is shown in the graph below.
-
-
-
-Minimize image
-Edit image
-Delete image
-
-Add a caption (optional)
+![ALERT 2023](/assets/images/alert/tellusant-americas-largest-enterprises-ranking-2023.PNG)
 
 A few themes stand out:
 
