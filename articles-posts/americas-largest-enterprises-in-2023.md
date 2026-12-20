@@ -1,11 +1,13 @@
-# The Roaring Forty — America's Largest Companies in 2023
+
+
+# America's Largest Enterprises Rankings in 2023
 
 **[Dr. Staffan Canback](https://www.linkedin.com/in/scanback/)**  
 Executive Chairman at Tellusant. Bridging management and science.
 
 *April 20, 2024*
 
-Tellusant's first official Roaring Forty list is out. It ranks the largest U.S. companies by value added—economist's preferred way to measure size.
+Tellusant's first official ALERT (America's LArgest Enterprises in the Twenties) list is out. It ranks U.S. companies by value added—economist's preferred way to measure size.
 
 **Alphabet overtook Apple by $400 million in value added in 2023.** Alphabet generated $174.1 billion and Apple $173.7 billion.
 
