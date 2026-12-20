@@ -1,6 +1,7 @@
 ---
 title: "America's Largest Enterprises in 2025"
 description: "Tellusant's third official America's Largest Enterprises Ranking in 2020s (ALERT) is out. It ranks the largest U.S. companies by value-added (VA)."
+date: 2026-04-15
 image: /assets/soca/social-card-alert.png
 ---
 
@@ -70,17 +71,17 @@ Below is a view of year-on-year growth for the 40 companies. Tech overwhelms non
 Tech is what drives the U.S. economy. Non-tech is a drag on the economy.  
 
 <p align="center">
-<img  src="assets/images/alert/tellusant-americas-largest-enterprises-growth-2025.svg" width="550" alt="Tellusant: America's largest enterprises in 2025">
+<img  src="../assets/images/alert/tellusant-americas-largest-enterprises-growth-2025.svg" width="550" alt="Tellusant: America's largest enterprises in 2025">
 </p>
 
 ## Definitions
 There are at least five ways to define corporate size:
 
 Value-Added (VA)
-Assets (net operating assets)
-(number of) Employees
+(Net Operating) Assets
+(Number of) Employees
 Revenue
-Cash Flow (free cash flow)
+(Free) Cash Flow
 
 The first three—VA, assets, employees—tell a size story. Revenue does not, while cash flow is too variable to be useful.
 
