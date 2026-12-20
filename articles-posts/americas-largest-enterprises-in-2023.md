@@ -30,11 +30,11 @@ Let us say that you sell us a pen for $1,000,000,000,001. We immediately sell it
 
 You have suddenly created the world’s largest company by revenue, and we the second largest. Yet you have added just $1 in value.
 
+Thus, **revenue is a meaningless metric** for comparing companies.
+
 In real life, trading companies are close to the example. They generate enormous revenue but add little value. Distributors are next, followed by retailers. Banks and biotech, on the other hand, have high VA relative to revenue.
 
 We call value-added as a share of revenue *density*. Among the companies we evaluated, Cardinal Health had a density of 3%. Morgan Stanley had the highest at 87%.
-
-Thus, **revenue is a meaningless metric** for comparing companies.
 
 ## Methods
 What is VA for a company? It is what is created internally. This is the sum of labor and capital that belong to the company. It excludes external purchases, which are VA of other companies. VA = revenue minus purchases = labor plus capital expenses (including tax payments). We call this General VA.
@@ -56,7 +56,7 @@ The ALERT list for 2023 is shown in the graph below.
 
 A few themes stand out:
 
-The Tech Juggernaut
+### The Tech Juggernaut
 The U.S. has by far the most vibrant tech sector in the world. Many countries have entrepreneurs and startups, but only the U.S. has managed to scale a few such companies to make half of the Top 10. Facebook, now Meta, was founded less than 20 years before the 2023 list. Google, now Alphabet, a few years earlier.
 
 This success is not self-made by the younger companies. They stand on the shoulders of earlier giants like Hewlett-Packard, IBM, and Microsoft (still in the race), Intel, or Texas Instruments.
@@ -91,6 +91,7 @@ Finally, how much did the Roaring Forty grow between 2022 and 2023? 4.2%. That i
 
 This concludes this year’s review of America’s largest companies. Tellusant will publish the Roaring Forty annually.
 
+---
 ## Notes
 
 ¹ After deducting subsidies and adding taxes.
