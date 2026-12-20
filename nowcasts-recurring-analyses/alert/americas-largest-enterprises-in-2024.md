@@ -1,13 +1,14 @@
 ---
 title: "America's Largest Enterprises in 2024"
 description: "Tellusant's second official America's Largest Enterprises Ranking in 2020s (ALERT) is out. It ranks the largest U.S. companies by value added (VA)."
+date: 2025-03-20
 image: /assets/soca/social-card-alert.png
 ---
 
 
 # America's Largest Enterprises in 2024
 
-<a href="{{ site.related_sites.canback.url }}" target="_blank" style="color: black; text-decoration: none;"><i>By {{ site.related_sites.canback.name }}</i></a>, <a href="{{ site.company.url }}" target="_blank" style="color: black; text-decoration: none;"><i>{{ site.company.name }}</i></a> <span> | </span>*2025--03-20*
+<a href="{{ site.related_sites.canback.url }}" target="_blank" style="color: black; text-decoration: none;"><i>By {{ site.related_sites.canback.name }}</i></a>, <a href="{{ site.company.url }}" target="_blank" style="color: black; text-decoration: none;"><i>{{ site.company.name }}</i></a> <span> | </span>*2025-03-20*
 
 Tellusant's second official America's Largest Enterprises Ranking in 2020s (ALERT) is out. It ranks the largest U.S. companies by value added (VA)—economist's preferred way to measure size—and a better method than ranking by revenue like Fortune does.
 
@@ -73,11 +74,11 @@ New to the list in 2024 are **Broadcom**, **Charter Communications**, and **Targ
 ## Definitions
 There are at least five ways to define corporate size:
 
-- Value Added (VA)
-- Assets (net operating assets)
-- (number of) Employees
+- Value-Added (VA)
+- (Net Operating) Assets
+- (Number of) Employees
 - Revenue
-- Cash Flow (free cash flow)
+- (Free) Cash Flow
 
 The first three — VA, assets, employees — tell a size story. Revenue does not, while cash flow is too variable to be useful.
 
