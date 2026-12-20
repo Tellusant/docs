@@ -20,10 +20,10 @@ Before discussing our list, a few words on why we use value-added as the size me
 There are at least five ways to define corporate size:  
 
 - Value-Added (VA)  
-- Assets (net operating assets)  
-- (number of) Employees  
+- (Net Operating) Assets 
+- (Number of) Employees  
 - Revenue  
-- (Free) Cash flow  
+- (Free) Cash Flow  
 
 The first three—VA, assets, employees—tell a size story. Revenue does not, while cash flow is too variable to be useful.
 
