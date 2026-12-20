@@ -56,7 +56,7 @@ In our case, we use *Specific VA*. This differs from *General VA* by excluding n
 The ALERT list for 2023 is shown in the graph below.
 
 <p align="center">
-<img  src="assets/images/alert/tellusant-americas-largest-enterprises-rank-2023.png" width="600" alt="Tellusant: America's largest enterprises ranking in 20235">
+<img  src="assets/images/alert/tellusant-americas-largest-enterprises-ranking-2023.png" width="600" alt="Tellusant: America's largest enterprises ranking in 20235">
 </p>
 
 
@@ -93,9 +93,9 @@ Berkshire Hathaway climbed from 17th to 13th. Like General Electric many years a
 
 [Pfizer](https://www.linkedin.com/company/pfizer/) fell from 15th to 32nd due to its dependence on Covid-related revenue. As the CEO put it, “First, the hard truth. We missed our initial projections, largely due to the decline in sales of our COVID-19 products.”
 
-Finally, how much did the Roaring Forty grow between 2022 and 2023? 4.2%. That is, they barely beat inflation of 3.6%. This shows how hard it is to be at the top.
+Finally, how much did the ALERT list grow between 2022 and 2023? 4.2%. That is, they barely beat inflation of 3.6%. This shows how hard it is to be at the top.
 
-This concludes this year’s review of America’s largest companies. Tellusant will publish the Roaring Forty annually.
+This concludes this year’s review of America’s largest companies. Tellusant will publish the ALERT list annually.
 
 ---
 ## Notes
