@@ -1,17 +1,20 @@
+---
+title: "America's Largest Enterprises Ranking in 2023"
+description: "Tellusant's first list of America's Largest Enterprises Ranking in the 2020s (ALERT) is out. It ranks the largest U.S. companies by value-added (VA)."
+date: 2024-04-20
+image: /assets/social-card-publ.png
+---
 
 
-# America's Largest Enterprises Rankings in 2023
+# America's Largest Enterprises Ranking in 2023
 
-**[Dr. Staffan Canback](https://www.linkedin.com/in/scanback/)**  
-Executive Chairman at Tellusant. Bridging management and science.
+<a href="{{ site.related_sites.canback.url }}" target="_blank" style="color: black; text-decoration: none;"><i>By Dr. Staffan Canback</i></a>, <a href="{{ site.company.url }}" target="_blank" style="color: black; text-decoration: none;"><i>Tellusant, Inc.</i>
 
-*April 20, 2024*
+Tellusant's first list of America's Largest Enterprises Ranking in the 2020s (ALERT) is out. It ranks the largest U.S. companies by value-added (VA).
 
-Tellusant's first official ALERT (America's LArgest Enterprises in the Twenties) list is out. It ranks U.S. companies by value added—economist's preferred way to measure size.
+Headline: **Alphabet overtook Apple in 2023 for top position.**
 
-**Alphabet overtook Apple by $400 million in value added in 2023.** Alphabet generated $174.1 billion and Apple $173.7 billion.
-
-Before discussing our list, a few words on why we use value added as the size metric and our methods.
+Before discussing our list, a few words on why we use value-added as the size metric and bit on our methods.
 
 ## Definitions
 There are at least five ways to define corporate size:  
@@ -20,8 +23,8 @@ There are at least five ways to define corporate size:
 - Assets (net operating assets)  
 - (number of) Employees  
 - Revenue  
-- (Free) Cash flow
-- 
+- (Free) Cash flow  
+
 The first three—VA, assets, employees—tell a size story. Revenue does not, while cash flow is too variable to be useful.
 
 Why is revenue such a poor measure of size?
@@ -52,7 +55,10 @@ In our case, we use *Specific VA*. This differs from *General VA* by excluding n
 ## ALERT
 The ALERT list for 2023 is shown in the graph below.
 
-![Graph](/assets/imahes/alert.x.PNG)
+<p align="center">
+<img  src="assets/images/alert/tellusant-americas-largest-enterprises-rank-2023.PNG" width="600" alt="Tellusant: America's largest enterprises ranking in 20235">
+</p>
+
 
 A few themes stand out:
 
