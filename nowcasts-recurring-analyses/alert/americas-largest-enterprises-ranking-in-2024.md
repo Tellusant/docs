@@ -5,7 +5,6 @@ date: 2025-03-20
 image: /assets/soca/social-card-alert.png
 ---
 
-
 # America's Largest Enterprises in 2024
 
 <a href="{{ site.related_sites.canback.url }}" target="_blank" style="color: black; text-decoration: none;"><i>By {{ site.related_sites.canback.name }}</i></a>, <a href="{{ site.company.url }}" target="_blank" style="color: black; text-decoration: none;"><i>{{ site.company.name }}</i></a> <span> | </span>*2025-03-20*
