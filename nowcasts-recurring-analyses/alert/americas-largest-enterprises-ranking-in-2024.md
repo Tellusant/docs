@@ -9,6 +9,10 @@ image: /assets/soca/social-card-alert.png
 
 <a href="{{ site.related_sites.canback.url }}" target="_blank" style="color: black; text-decoration: none;"><i>By {{ site.related_sites.canback.name }}</i></a>, <a href="{{ site.company.url }}" target="_blank" style="color: black; text-decoration: none;"><i>{{ site.company.name }}</i></a> <span> | </span>*2025-03-20*
 
+<p style="font-size: 0.8rem;">
+Find <a href="americas-largest-enterprises-ranking-in-2025.html">2025 here</a> and <a href="americas-largest-enterprises-ranking-in-2023.html">2023 here</a>.
+</p>
+
 Tellusant's second official America's Largest Enterprises Ranking in 2020s (ALERT) is out. It ranks the largest U.S. companies by value added (VA)—economist's preferred way to measure size—and a better method than ranking by revenue like Fortune does.
 
 **Amazon** maintains its lead at the top in 2024 and is the clear #1.
