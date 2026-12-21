@@ -8,7 +8,7 @@ image: /assets/soca/social-card-alert.png
 
 # America's Largest Enterprises in 2023
 
-<a href="{{ site.related_sites.canback.url }}" target="_blank" style="color: black; text-decoration: none;"><i>By Dr. Staffan Canback</i></a>, <a href="{{ site.company.url }}" target="_blank" style="color: black; text-decoration: none;"><i>Tellusant, Inc.</i>
+<a href="{{ site.related_sites.canback.url }}" target="_blank" style="color: black; text-decoration: none;"><i>By Dr. Staffan Canback</i></a>, <a href="{{ site.company.url }}" target="_blank" style="color: black; text-decoration: none;"><i>Tellusant, Inc.</i><span> | </span>*2024-04-20*
 
 <p style="font-size: 0.8rem;">
 Find <a href="americas-largest-enterprises-ranking-in-2025.html">2025 here</a> and <a href="americas-largest-enterprises-ranking-in-2024.html">2024 here</a>.
