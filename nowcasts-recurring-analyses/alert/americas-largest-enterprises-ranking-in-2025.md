@@ -21,7 +21,7 @@ We start by presenting the **results**, which is what most people are interested
 The **ALERT** list for 2025 is shown in the graph below. Companies are ranked by value-added (VA). We also show the position change from previous year (Δ24-25), and the ratio of VA to revenue, which we call density.  
 
 <p align="center">
-<img  src="../assets/images/alert/tellusant-americas-largest-enterprises-rank-2025.svg" width="600" alt="Tellusant: America's largest enterprises in 2025">
+<img  src="../assets/images/alert/tellusant-americas-largest-enterprises-ranking-2025.svg" width="600" alt="Tellusant: America's largest enterprises in 2025">
 </p>
 
 Note that it is neither good nor bad to be large from a performance perspective. Having high or low density has no impact on performance either. Our list is only for informational purposes.  
