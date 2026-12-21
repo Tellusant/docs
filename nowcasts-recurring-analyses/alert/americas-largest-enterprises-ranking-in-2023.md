@@ -3,8 +3,10 @@ title: "America's Largest Enterprises Ranking in 2023 (ALERT)"
 description: "Tellusant's first list of America's Largest Enterprises Ranking in the 2020s (ALERT) is out. It ranks the largest U.S. companies by value-added (VA)."
 date: 2024-04-20
 image: /assets/soca/social-card-alert.png
+redirect_from: 
+  - /articles-posts/americas-largest-enterprises-in-2023
+  - /articles-posts/americas-largest-enterprises-in-2023.html
 ---
-
 
 # America's Largest Enterprises in 2023
 
@@ -33,7 +35,7 @@ The first three—VA, assets, employees—tell a size story. Revenue does not, w
 
 Why is revenue such a poor measure of size?
 
-Let us say that you sell us a pen for <span>$</span>1,000,000,000,001. We immediately sell it back to you for $1 trillion.
+Let us say that you sell us a pen for 1 trillion and 1 dollars (1,000,000,000,001). We immediately sell it back to you for 1 trillion dollars.
 
 You have suddenly created the world’s largest company by revenue, and we the second largest. Yet you have added just $1 in value.
 

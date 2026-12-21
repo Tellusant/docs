@@ -3,6 +3,9 @@ title: "America's Largest Enterprises in 2024"
 description: "Tellusant's second official America's Largest Enterprises Ranking in 2020s (ALERT) is out. It ranks the largest U.S. companies by value added (VA)."
 date: 2025-03-20
 image: /assets/soca/social-card-alert.png
+redirect_from: 
+  - /articles-posts/americas-largest-enterprises-in-2024
+  - /articles-posts/americas-largest-enterprises-in-2024.html
 ---
 
 # America's Largest Enterprises in 2024
