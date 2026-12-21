@@ -3,8 +3,10 @@ title: "America's Largest Enterprises Ranking in 2023 (ALERT)"
 description: "Tellusant's first list of America's Largest Enterprises Ranking in the 2020s (ALERT) is out. It ranks the largest U.S. companies by value-added (VA)."
 date: 2024-04-20
 image: /assets/soca/social-card-alert.png
+redirect_from: 
+  - /articles-posts/americas-largest-enterprises-in-2023
+  - /articles-posts/americas-largest-enterprises-in-2023.html
 ---
-
 
 # America's Largest Enterprises in 2023
 
