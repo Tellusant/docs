@@ -52,9 +52,6 @@ Our Paragonal database quantifies productivity of countries, companies, and thei
 ### [PoluSim Use-Cases](polusim-use-cases.md)
 PoluSim has multiple uses within large companies. Here we share summaries of six use-cases.  
 
-### [America's Largest Enterprises in 2025](americas-largest-enterprises-in-2025.md)
-Tellusant’s third official America’s Largest Enterprises Ranking in the Twenties (ALERT) is out. It ranks the largest U.S. companies by value added (VA)—economist’s preferred way to measure size.  
-
 ### [How to Specify and Evaluate Predictive Models](predictive-model-specification-and-evaluation-framework.md)
 Statistical models are seldom well contextualized and evaluating them becomes a laundry list of observations and questions.  Here we suggest a structured approach based on the law of threes for both the specification and evaluation phases.  
 
@@ -86,9 +83,6 @@ The Tellusant Global Retreat is held in Punta Cana, Dominican Republic, this yea
 
 ### [The Horns of the Dilemma #2](horns-dilemma-2.md) 
 Trade-offs between predictive, explanatory, and understandable models in statistical analysis.  
-
-### [America's Largest Enterprises in 2024](americas-largest-enterprises-in-2024.md)
-Tellusant's second official America's Largest Enterprises Ranking (ALERT) is out. It ranks the largest U.S. companies by value added (VA) — economist's preferred way to measure size — and a better method than ranking by revenue like Fortune does. Amazon is largest by far.
 
 ### [Greenhouse Gas Productivity](greenhouse-gas-productivity.md)
 Climate change is the problem of the century. How do countries differ in their ability to manage the greenhouse gases (GHG) that cause it?  
