@@ -35,7 +35,7 @@ The first three—VA, assets, employees—tell a size story. Revenue does not, w
 
 Why is revenue such a poor measure of size?
 
-Let us say that you sell us a pen for <span>$</span>1,000,000,000,001. We immediately sell it back to you for $1 trillion.
+Let us say that you sell us a pen for 1 trillion and 1 dollars (1,000,000,000,001). We immediately sell it back to you for 1 trillion dollars.
 
 You have suddenly created the world’s largest company by revenue, and we the second largest. Yet you have added just $1 in value.
 
