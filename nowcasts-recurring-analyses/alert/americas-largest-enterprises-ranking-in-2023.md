@@ -62,7 +62,7 @@ In our case, we use *Specific VA*. This differs from *General VA* by excluding n
 The ALERT list for 2023 is shown in the graph below.
 
 <p align="center">
-<img  src="../assets/images/alert/tellusant-americas-largest-enterprises-ranking-2023.png" width="600" alt="Tellusant: America's largest enterprises ranking in 20235">
+<img  src="../assets/images/alert/tellusant-americas-largest-enterprises-ranking-2023.svg" width="600" alt="Tellusant: America's largest enterprises ranking in 2023">
 </p>
 
 
