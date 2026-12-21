@@ -10,6 +10,10 @@ image: /assets/soca/social-card-alert.png
 
 <a href="{{ site.related_sites.canback.url }}" target="_blank" style="color: black; text-decoration: none;"><i>By Dr. Staffan Canback</i></a>, <a href="{{ site.company.url }}" target="_blank" style="color: black; text-decoration: none;"><i>Tellusant, Inc.</i>
 
+<p style="font-size: 0.8rem;">
+Find <a href="americas-largest-enterprises-ranking-in-2025.html">2025 here</a> and <a href="americas-largest-enterprises-ranking-in-2024.html">2024 here</a>.
+</p>
+
 Tellusant's first list of America's Largest Enterprises Ranking in the 2020s (ALERT) is out. It ranks the largest U.S. companies by value-added (VA).
 
 Headline: Alphabet overtook Apple in 2023 for top position.
