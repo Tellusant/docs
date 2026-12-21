@@ -6,7 +6,7 @@ image: /assets/soca/social-card-alert.png
 ---
 
 
-# America's Largest Enterprises Ranking in 2023 (ALERT)
+# America's Largest Enterprises in 2023
 
 <a href="{{ site.related_sites.canback.url }}" target="_blank" style="color: black; text-decoration: none;"><i>By Dr. Staffan Canback</i></a>, <a href="{{ site.company.url }}" target="_blank" style="color: black; text-decoration: none;"><i>Tellusant, Inc.</i>
 
