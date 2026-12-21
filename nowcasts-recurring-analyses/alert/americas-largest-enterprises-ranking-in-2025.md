@@ -11,7 +11,7 @@ image: /assets/soca/social-card-alert.png
 <a href="{{ site.related_sites.canback.url }}" target="_blank" style="color: black; text-decoration: none;"><i>By Dr. Staffan Canback</i></a>, <a href="{{ site.company.url }}" target="_blank" style="color: black; text-decoration: none;"><i>Tellusant, Inc.</i>
 
 <p style="font-size: 0.8rem;">
-Find <a href=americas-largest-enterprises-ranking-in-2024.html>2024 here</a> and <a href=americas-largest-enterprises-ranking-in-2023.html>2023 here</a>.
+Find <a href="americas-largest-enterprises-ranking-in-2024.html">2024 here</a> and <a href="americas-largest-enterprises-ranking-in-2023.html">2023 here</a>.
 </p>
 
 Tellusant's third official **America's Largest Enterprises Ranking in the Twenties (ALERT)** is out. It ranks the largest U.S. companies by value-added (VA)—economist's preferred way to measure size—and a better method than ranking by revenue like Fortune does.  
