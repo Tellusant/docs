@@ -3,6 +3,7 @@
 TelluBase | Methodological note | December 18, 2026
 
 ## 1. Rationale
+
 > Yesterday I wrote that world GDP will grow 2.9% next year and 0.9% of this comes from demographic changes. But it now struck me as wrong. I took global GDP growth and divided by total working age-pop growth = 2%, and working-age pop growth is 0.9%.
 >
 > However, while mathemaically correct, this does not capture that most GDP growth is in affluent or mid-income countries, and most working-age pop growth is in poor countries. Mixing them like this makes no sense.
@@ -11,9 +12,7 @@ TelluBase | Methodological note | December 18, 2026
 
 Your concern is well founded. The original calculation is mathematically correct as a global accounting identity, but it is not a good estimate of the economic contribution of demographic change.
 
-**You are implicitly assuming that an additional working-age person in a low-income country contributes as much to global GDP as an additional working-age person in a high-income country.**
-
-The recommended approach is to decompose growth within each country and aggregate the contributions using base-year GDP weights. A median is inappropriate because the objective is to explain aggregate output growth, not the experience of a typical country.
+**You are implicitly assuming that an additional working-age person in a low-income country contributes as much to global GDP as an additional working-age person in a high-income country.**weights. A median is inappropriate because the objective is to explain aggregate output growth, not the experience of a typical country.
 
 ## 2. Basic two-part decomposition
 
@@ -193,4 +192,23 @@ Contributions are in percentage points; total GDP growth is in percent. Rounding
 
 ### Next steps and limitations
 
-Extend the analysis to regional groupings (including the EU and Latin America) when classifications are available. Plot the annual three-part contributions across 1970–2050, distinguishing historical observations from forecasts. The results are accounting contributions, not causal estimates. The GDP valuation labels follow the interpretation of the source column names; regional classifications and the historical/forecast cutoff have not yet been supplied. The current Excel implementation relies on source row order; stronger key-based integrity checks can be introduced in a future version.
+Regional calculations are now available for EU, TelluReg, IMFclass and TelluSubreg in the v3 workbook; further interpretation remains to be undertaken. Plot the annual three-part contributions across 1970–2050, distinguishing historical observations from forecasts. The results are accounting contributions, not causal estimates. The GDP valuation labels follow the interpretation of the source column names; the historical/forecast cutoff has not yet been supplied. The current Excel implementation relies on source row order; stronger key-based integrity checks can be introduced in a future version.
+
+## 9. Comparison of six major economies
+
+Source: TelluBase GDP growth decomposition v3.xlsx, `PPP comparison` and `MER comparison`. Both worksheets cover 1970–2050. The five individual countries are decomposed directly, without cross-country weighting. The EU is aggregated using preceding-year country GDP shares and a fixed current-membership definition.
+
+### 2027 forecast (constant PPP GDP)
+
+| Economy | Population | Age structure | Demographic total | Economic performance | GDP growth |
+|---|---:|---:|---:|---:|---:|
+| USA | 0.49 | −0.40 | 0.09 | 2.01 | 2.10 |
+| China | −0.23 | 0.28 | 0.05 | 3.37 | 3.42 |
+| India | 0.85 | 0.23 | 1.08 | 4.51 | 5.59 |
+| Japan | −0.57 | −0.03 | −0.60 | 1.31 | 0.72 |
+| UK | 0.52 | 0.01 | 0.53 | 0.96 | 1.49 |
+| EU | −0.10 | −0.40 | −0.50 | 1.92 | 1.42 |
+
+Contributions are in percentage points; GDP growth is in percent. Rounding may affect displayed sums. The world demographic contribution is +0.34 percentage points.
+
+India retains a substantial demographic dividend, while the UK also benefits from population growth. In the USA, a declining working-age share largely offsets population growth; in China, an increasing working-age share offsets population decline in 2027. Japan and the EU experience demographic drag, primarily from population decline in Japan and changes in age structure in the EU. These contrasts illustrate why the three-part decomposition is more informative than population growth alone.
