@@ -1,3 +1,9 @@
+---
+title: "The Shape of the World Economy"
+date: 2026-12-23
+description: "."
+image: /assets/soca/social-card-publ.png
+---
 # The Shape of the World Economy
 <a href="{{ site.related_sites.canback.url }}" target="_blank" style="color: black; text-decoration: none;"><i>By {{ site.related_sites.canback.name }}</i></a>, <a href="{{ site.company.url }}" target="_blank" style="color: black; text-decoration: none;"><i>{{ site.company.name }}</i></a>
  <span> | </span>*2026-12-23*
