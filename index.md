@@ -13,7 +13,7 @@ seo:
 
 This open access repository contains the published works of Tellusant team members covering strategy, management and economics.  
 
-*[This is a subdomain of our main website](https://tellusant.com).*  [README](README.md) 
+*[This is a subdomain of our main website](https://tellusant.com).* $/qquad$ [README](README.md) 
 
 --- 
 ## [Company Information](information/index.md)
