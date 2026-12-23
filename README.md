@@ -22,43 +22,43 @@ The repository is divided by topic:
 [Read about us and learn about our credibility](https://docs.tellusant.com/about/)  
 
 ## Repository Sections
-### Company Information
+**Company Information**  
 Find the main descriptions of Tellusant and its products.
 
-**Articles & Posts**
+**Articles & Posts**  
 We have hundreds of LinkedIn and Medium articles and posts that are lost because of the ephemeral character of social media. We gradually save them for posterity here.
 
-**Quick Reads**
+**Quick Reads**  
 This page gives descriptions and links to our extensive library of Tellusant Quick Reads—mostly two-pagers on important management topics relating to our expertise.
 
-**Scientific Papers et Plus**
+**Scientific Papers et Plus**  
 Here we share academic and business papers (journal articles, working papers, dissertation, and more) by our members.
 
-**Presentations**
+**Presentations**  
 Public speeches, lectures and other presentations in slide format by Tellusant members.
 
-**Nowcasts & Recurring Anlysis**
+**Nowcasts & Recurring Anlysis**  
 We release our Beige Book Nowcast of Current Economic Activity every 1½ months, our U.S. Recession Nowcast every day, and our E-Commerce Analysis every quarter.
 
-**Factsheets**
+**Factsheets**  
 We provide free TelluBase data to select public institutions and media. These are small, but important, subsets of the full product.
 
-**Videos**
+**Videos**  
 Our videos cover our company and products, trade visits, travel experiences, and research topics. They are hosted on Vimeo (and on our website).
 
-**Maps**
+**Maps**  
 We create an immense amount of maps on various topics. See some of them in glorious SVG.
 
-**Press Releases**
+**Press Releases**  
 View our press releases covering important news from our company.
 
-**External Citations**
+**External Citations**  
 See how external authorities (academic journals, newspapers, TV, governments, NGOs, companies) cite Tellusant and its team members publicly.
 
-**Recommended Readings**
+**Recommended Readings**  
 These are works we wish we had written, but did not.
 
-**Other Materials**
+**Other Materials**  
 Bits and pieces such as event posters and photos.
 
 ---
