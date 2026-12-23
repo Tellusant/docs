@@ -12,9 +12,11 @@ How is the world economy performing in 2026? And what can we expect in 2027? IMF
 
 The graph shows that the 2026 growth is expected to be around average despite wars and tariffs. 2027 may be slightly higher. The 2020s have been around average in all years except the 2020 pandemic year and the bounce back in 2021.
 
+<div style="width: 90vw; max-width: 1400px; position: relative; left: 50%; right: 50%; margin-left: -45vw; margin-right: -45vw;">
 <p align="center">
-<img  src="assets/images/global-growth/s.canback-tellusant-global-economic-growth-kde.svg" width="800" alt="Global economic growth KDE curve 1970-">
-</p>  
+<img  src="assets/images/global-growth/s.canback-tellusant-global-economic-growth-kde.svg" width="900" alt="Global Economic Growth">
+</p>
+</div>
 
 We measure economic performance as growth in GDP per working-age population in line with respected authorities. The graph below shows that what many think of as an economic decline is in fact a demographic decline. Over 1 percentage point decline in annual growth is due to demographic headwinds since the 1970s.
 
