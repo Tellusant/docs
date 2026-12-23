@@ -1,3 +1,8 @@
+---
+robots: noindex, nofollow
+sitemap: false
+---
+
 # Decomposing World GDP Growth: The Demographic Contribution
 
 TelluBase | Methodological note | December 18, 2026
