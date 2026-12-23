@@ -3,6 +3,7 @@ title: "The Shape of the World Economy"
 date: 2026-12-23
 description: "This post tells the story of global economic (and demographic) growth in graphs, with no supporting text. Three graphs explain where we are at, and where we came from."
 image: /assets/soca/social-card-wiggle.png
+footer: false
 ---
 # The Shape of the World Economy
 <a href="{{ site.related_sites.canback.url }}" target="_blank" style="color: black; text-decoration: none;"><i>By {{ site.related_sites.canback.name }}</i></a>, <a href="{{ site.company.url }}" target="_blank" style="color: black; text-decoration: none;"><i>{{ site.company.name }}</i></a>
