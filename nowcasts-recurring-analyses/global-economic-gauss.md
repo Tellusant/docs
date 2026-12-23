@@ -19,7 +19,7 @@ The graph shows that the 2026 growth is expected to be around average despite wa
 We measure economic performance as growth in GDP per working-age population in line with respected authorities. The graph below shows that what many think of as an economic decline is in fact a demographic decline. Over 1 percentage point decline in annual growth is due to demographic headwinds since the 1970s.
 
 <p align="center">
-<img  src="assets/images/gauss/s.canback-tellusant-global-demographic-growth.svg" width="700" alt="Working-age population growth 1970-">
+<img  src="assets/images/global-growth/s.canback-tellusant-global-demographic-growth.svg" width="450" alt="Working-age population growth 1970-">
 </p>  
 
 Both the economic and demographic numbers are calculated based on GDP weights for each country. The weights are re-calculated every year based on changes in GDP. For those technically minded, we use a **chain-weighted calculation with Laspeyres indexing**.
