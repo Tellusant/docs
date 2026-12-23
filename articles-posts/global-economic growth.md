@@ -18,7 +18,7 @@
 <br/>
 <br/>
 <p align="center">
-<img  src="assets/images/global-growth/global-economic-growth-kde.svg" width="500" alt="Global Economic Growth">
+<img  src="assets/images/global-growth/global-economic-growth-kde.svg" width="700" alt="Global Economic Growth">
 </p>
 <br/>
 <br/>
