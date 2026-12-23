@@ -1,3 +1,5 @@
-[Economic](assets/images/global-growth/global-economic-growth.svg)  
+# Global Economic Growth
 
-[Demographic](assets/images/global-growth/global-demographic-growth.svg)  
+![Economic](assets/images/global-growth/global-economic-growth.svg)  
+
+![Demographic](assets/images/global-growth/global-demographic-growth.svg)  
