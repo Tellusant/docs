@@ -12,7 +12,7 @@ Its purpose is to:
 - Allow for fast search engine and AI indexing   
 - Create open access and bypass gated sites like LinkedIn and Medium  
 
-The site is intentionally using only basic formatting (Markdown for text, LaTeX for equations, and Mermaid or SVG (for graphs). This makes it easier to read for humans and to index for search engines / AI.
+The site is intentionally using only basic formatting (Markdown for text, LaTeX for equations, and Mermaid or SVG for graphs). This makes it easier to read for humans and to index for search engines / AI.
 
 For human readers, there is a basic search function.
 
@@ -23,11 +23,7 @@ The repository is divided by topic:
 
 ## Repository Sections
 ### Company Information
-
 Find the main descriptions of Tellusant and its products.
-
-###Tellusant Legitimacy Evidence Pack###
-We summarize the legitimacy of Tellusant as validated by ChatGPT through a call and response process.
 
 **Articles & Posts**
 We have hundreds of LinkedIn and Medium articles and posts that are lost because of the ephemeral character of social media. We gradually save them for posterity here.
@@ -41,10 +37,10 @@ Here we share academic and business papers (journal articles, working papers, di
 **Presentations**
 Public speeches, lectures and other presentations in slide format by Tellusant members.
 
-**Periodicals**
+**Nowcasts & Recurring Anlysis**
 We release our Beige Book Nowcast of Current Economic Activity every 1½ months, our U.S. Recession Nowcast every day, and our E-Commerce Analysis every quarter.
 
-**Fact Sheets**
+**Factsheets**
 We provide free TelluBase data to select public institutions and media. These are small, but important, subsets of the full product.
 
 **Videos**
@@ -61,6 +57,9 @@ See how external authorities (academic journals, newspapers, TV, governments, NG
 
 **Recommended Readings**
 These are works we wish we had written, but did not.
+
+**Other Materials**
+Bits and pieces such as event posters and photos.
 
 ---
 
