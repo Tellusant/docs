@@ -2,7 +2,7 @@
 title: Tellusant Publications for Business, Academia, Government & Media
 seo_title: Tellusant Publications for Business, Academia, Government & Media
 description: This open access repository contains the published works of Tellusant team members covering strategy, management and economics.
-date: 2026-08-19
+date: 2026-12-23
 image: /assets/social-card-publ.png
 seo:
   type: WebSite
