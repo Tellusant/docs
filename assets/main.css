@@ -28,7 +28,7 @@ body {
 /* Images never overflow their containers */
 
 img {
-  max-width: 100%;
+  max-width: 120%;
   height: auto;
 }
 
