@@ -26,4 +26,4 @@ We measure economic performance as growth in GDP per working-age population in l
 
 Both the economic and demographic numbers are calculated based on GDP weights for each country. The weights are re-calculated every year based on changes in GDP. For those technically minded, we use a **chain-weighted calculation with Laspeyres indexing**.
 
-<a href="https://tellubase.com"  target="_blank" ><span style="color: black; text-decoration: none">The same analysis is available for regions and countries (from 1970), and cities (from 2000) based on </span><b>TelluBase</b> data</a>
+<a href="https://tellubase.com"  target="_blank" ><span style="color: black; text-decoration: none">The same analysis is available for regions and countries (from 1970), and cities (from 2000) based on </span><b>TelluBase</b><span style="color: black; text-decoration: none"> data</span></a>
