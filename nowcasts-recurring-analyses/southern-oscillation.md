@@ -19,7 +19,7 @@ The Southern Oscillation is the shifting currents in the Pacific Ocean near Sout
 
 Agricultural yields and commodity prices for many crops are heavily influenced by the Southern Oscillation. In 2024, cocoa prices spiked because of a strong El Niño negatively impacting production in west Africa.
 
-We track the Southern Oscillation systematically because some of our clients have an intense interest in how it evolves. The graph below shows the trend since 2000.
+We track the Southern Oscillation systematically because some of our clients have an intense interest in how it evolves. The graph below shows the trend since 2012.
 
 <p align="center">
 <img  src="assets/images/enso/s.canback-tellusant-enso-recent-history.svg" width="700" alt="S.Canback, Tellusant: Southern oscillation">
