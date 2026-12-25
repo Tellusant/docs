@@ -10,7 +10,7 @@ image: /assets/social-card-gauss.png
 
 How is the world economy performing in 2026? And what can we expect in 2027? IMF's World Economic Outlook (WEO) was recently released and we use it to assess performance by year from 1970 till 2027, illustrated with a kernel density estimator graph.  
 
-> We have revised our methodology thoroughly. We now use economic economic theory rather than mathematical logic to determine how much of GDP growth comes from economic factors and how much from demographic factors. This reduces demographic contribution from 0.9% to 0.3% in 2027.<sup>*</sup>   
+> We have revised our methodology thoroughly. We now use economic economic theory rather than mathematical logic to determine how much of GDP growth comes from economic factors and how much from demographic factors. This reduces demographic contribution from 0.9% to 0.3% in 2027.[^*]   
 {: .blockcomment}
 
 
@@ -33,4 +33,4 @@ Both the economic and demographic numbers are calculated based on GDP weights fo
 <a href="https://tellubase.com"  target="_blank" ><span style="color: black; text-decoration: none">The same analysis is available for regions and countries (from 1970), and cities (from 2000) based on </span><b>TelluBase</b><span style="color: black; text-decoration: none"> data</span></a>
 
 ---
-<sup>*</sup> A lengthy exposition of the new method with equations and numeric examples is available upon request.
+[^*] A lengthy exposition of the new method with equations and numeric examples is available upon request.
