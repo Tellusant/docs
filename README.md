@@ -1,21 +1,10 @@
 # Tellusant Publications Repository
 
-<a href="https://tellusant.com" style="color: black; text-decoration: none;">
-  <i>By Tellusant, Inc.</i>
+<i>By Tellusant, Inc.</i>
 </a><br>
 &nbsp;  
 
-This repository contains various published materials by Tellusant team members. 
-Its purpose is to:
-- Serve as a consolidated hub for all our publications  
-- Give longevity beyond what social media offer  
-- Allow for fast search engine and AI indexing   
-- Create open access and bypass gated sites like LinkedIn and Medium  
-
-The site is intentionally using only basic formatting (Markdown for text, LaTeX for equations, and Mermaid or SVG for graphs). This makes it easier to read for humans and to index for search engines / AI.
-
-For human readers, there is a basic search function.
-
+[Tellusant's  publications repository](https://docs.tellusant.com) contains  published materials by Tellusant team members. 
 The repository is divided by topic:
 
 ## About Tellusant
@@ -61,9 +50,14 @@ These are works we wish we had written, but did not.
 **Other Materials**  
 Bits and pieces such as event posters and photos.
 
----
+## Purpose
+The site's purpose is to:
+- Serve as a consolidated hub for all our publications  
+- Give longevity beyond what social media offer  
+- Allow for fast search engine and AI indexing   
+- Create open access and bypass gated sites like LinkedIn and Medium  
 
-#### [Enter the repository](index.md)   
+The site intentionally uses only basic formatting (Markdown for text, LaTeX for equations, and Mermaid or SVG for graphs). This makes it easier to read for humans and to index for search engines / AI.
 
 ## License
 [Creative Commons Attribution Sharealike International 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en)
