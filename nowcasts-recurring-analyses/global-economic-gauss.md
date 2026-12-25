@@ -10,6 +10,9 @@ image: /assets/social-card-gauss.png
 
 How is the world economy performing in 2026? And what can we expect in 2027? IMF's World Economic Outlook (WEO) was recently released and we use it to assess performance by year from 1970 till 2027, illustrated with a kernel density estimator graph.  
 
+> We have revised our methodology thoroughly. We now use economic economic theory rather than mathematical logic to determine how much of GDP growth comes from economic factors and how much from demographic factors. This reduces demographic contribution from 0.9% to 0.3% in 2027.
+
+
 The graph shows that the 2026 growth is expected to be around average despite wars and tariffs. 2027 may be slightly higher. The 2020s have been around average in all years except the 2020 pandemic year and the bounce back in 2021.
 
 <div style="width: 90vw; max-width: 1400px; position: relative; left: 50%; right: 50%; margin-left: -45vw; margin-right: -45vw;">
