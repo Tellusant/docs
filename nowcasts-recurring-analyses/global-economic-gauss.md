@@ -33,4 +33,4 @@ Both the economic and demographic numbers are calculated based on GDP weights fo
 <a href="https://tellubase.com"  target="_blank" ><span style="color: black; text-decoration: none">The same analysis is available for regions and countries (from 1970), and cities (from 2000) based on </span><b>TelluBase</b><span style="color: black; text-decoration: none"> data</span></a>
 
 ---
-<sup>*</sup> A lengthy documentation of the new method with equations and numeric examples is available upon request.
+<sup>*</sup> A lengthy exposition of the new method with equations and numeric examples is available upon request.
