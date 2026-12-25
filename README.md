@@ -4,8 +4,8 @@
 </a><br>
 &nbsp;  
 
-[Tellusant's  publications repository](https://docs.tellusant.com) contains  published materials by Tellusant team members. 
-The repository is divided by topic:
+[Tellusant's  publications repository](https://docs.tellusant.com) contains published materials by Tellusant and its team members. 
+The repository covers:
 
 ## About Tellusant
 [Read about us and learn about our credibility](https://docs.tellusant.com/about/)  
