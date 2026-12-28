@@ -11,11 +11,11 @@ image: /assets/social-card-gauss.png
 How is the world economy performing in 2026? And what can we expect in 2027? IMF's World Economic Outlook (WEO) was recently released and we use it to assess performance by year from 1970 till 2027, illustrated with a kernel density estimator graph.  
 
 
-> We have revised our methodology thoroughly. We now use economic economic theory rather than mathematical logic to determine how much of GDP growth comes from economic factors and how much from demographic factors. This reduces demographic contribution from 0.9% to 0.3% in 2027.[^1]   
+> We have revised our methodology thoroughly. We now use economic theory rather than mathematical logic to determine how much of GDP growth comes from economic factors and how much from demographic factors. This reduces demographic contribution from 0.9% to 0.3% in 2027.[^1]   
 {: .blockcomment}
 
 
-The graph shows that the 2026 growth is expected to be around average despite wars and tariffs. 2027 may be slightly higher. The 2020s have been around average in all years except the 2020 pandemic year and the bounce back in 2021.
+The graph shows that the 2026 growth is expected to be around average despite wars and tariffs. 2027 may be slightly higher. The 2020s have been around average in all years except the 2020 pandemic year and the bounce back in 2021.[^2]
 
 <div style="width: 90vw; max-width: 1400px; position: relative; left: 50%; right: 50%; margin-left: -45vw; margin-right: -45vw;">
 <p align="center">
@@ -34,4 +34,5 @@ Both the economic and demographic numbers are calculated based on GDP weights fo
 <a href="https://tellubase.com"  target="_blank" ><span style="color: black; text-decoration: none">The same analysis is available for regions and countries (from 1970), and cities (from 2000) based on </span><b>TelluBase</b><span style="color: black; text-decoration: none"> data</span></a>
 
 ---
-[^1]: A lengthy exposition of the new method with equations and numeric examples is available upon request.
+[^1]: A lengthy exposition of the new method with equations and numeric examples is available upon request.  
+[^2]: The average global economic growth rate is almost perfectly flat over the time frame at 2.1% p.a. with large variations around this average.
