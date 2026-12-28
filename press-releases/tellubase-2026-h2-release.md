@@ -14,7 +14,7 @@ News Provided By Tellusant, Inc. December 15, 2026, 12:30 GMT
 
 BOSTON, MA, UNITED STATES, December 15, 2026 /[EINPresswire.com](https://www.einpresswire.com/)/ --  
 
-**Tellusant** today released the November 2026 update of TelluBase. This is the ninth major update. The forecast for 2027 shows global GDP growth of 2.9% (of which 1.0% comes from demographic changes). This is slightly above average since 1970, and a marginal improvement on 2026. Thus, it will likely be a typical year. 
+**Tellusant** today released the November 2026 update of TelluBase. This is the ninth major update. The forecast for 2027 shows global GDP growth of 2.9% (of which 0.3% comes from demographic changes). This is slightly above average since 1970, and a marginal improvement on 2026. Thus, it will likely be a typical year. 
 
 **UPDATE SPECIFICS**  
 First, the TelluBase website has been thoroughly updated for ease of use and new functionality. It now contains worked examples for how to use TelluBase beyond Here is one example: Here is a deeply analytical example of how TelluBase is used: [Subnational ICT Opportunities in South Africa](../articles-posts/south-africa-subnational-ict-opportunities.md).
